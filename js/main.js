@@ -7,7 +7,7 @@ const completedList = document.getElementById('cont-completed-list');
 
 // Creamos la funcion que nos permite crear una nueva tarea a partir del formulario
 // Toda etiqueta que vamos a crear es a partir de la etiqueta pre-existente
-function createToDoItem(textoItem){
+function createToDoItem(textoItem) {
     // Creamos el nodo o elemento padre
     const item = document.createElement('div');
     item.classList.add('item-to-do');
@@ -32,3 +32,20 @@ function createToDoItem(textoItem){
     // Utilizamos el return para dar respuesta del elemento creado ya que lo usaremos mas adelante
     return item;
 }
+
+// Detectamos el click sobre el boton agregar con un evento de escucha o listener
+// Para que a partir de este evento se agregue la tarea dentro del contenedor cont-to-do-list
+
+addBtn.addEventListener('click', () => {
+    const textoItem = input.value.trim();
+
+    if (textoItem == "") {
+        alert('No se puede crear una tarea vacia');
+    } else {
+        const newItem = createToDoItem(textoItem);
+
+        toDoList.appendChild(newItem);
+
+        input.value = "";
+    }
+});
