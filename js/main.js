@@ -46,6 +46,29 @@ addBtn.addEventListener('click', () => {
 
         toDoList.appendChild(newItem);
 
-        input.value = "";
+        eventsToItem(newItem);
+
+        input.value = "";    
     }
 });
+
+// La siguiente funcion nos permitira agregar el funcionamiento principal sobre las tareas,es decir ,marcar la tarea como completada o en dado caso eliminarla
+function eventsToItem(item) {
+    // Utilizamos query selector para capturar el input y el button que estan dentro del item
+    const checkbox = item.querySelector('input');
+    const deleteBtn = item.querySelector('button');
+
+    // Completar la tarea
+    checkbox.addEventListener('change', () => {
+        if (checkbox.checked) {
+            completedList.appendChild(item);
+
+        } else {
+            toDoList.appendChild(item);
+        }
+    });
+
+    deleteBtn.addEventListener('click', () =>{
+       item.remove();
+    });
+}
