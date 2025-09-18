@@ -48,7 +48,7 @@ addBtn.addEventListener('click', () => {
 
         eventsToItem(newItem);
 
-        input.value = "";    
+        input.value = "";
     }
 });
 
@@ -68,7 +68,25 @@ function eventsToItem(item) {
         }
     });
 
-    deleteBtn.addEventListener('click', () =>{
-       item.remove();
+    deleteBtn.addEventListener('click', () => {
+        item.remove();
     });
 }
+
+const btnStyles = document.getElementById('change-styles');
+btnStyles.addEventListener('click', () => {
+    const linkCss = document.getElementById('enlace-estilos');
+
+    if (linkCss.getAttribute('href') == 'css/style.css') {
+
+        linkCss.setAttribute('href', 'css/style-noche.css');
+
+        btnStyles.textContent = "Modo Dia";
+
+    } else {
+        linkCss.setAttribute('href', 'css/style.css');
+
+        btnStyles.textContent = "Modo Noche";
+    }
+
+})

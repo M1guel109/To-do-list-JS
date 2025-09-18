@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+#global-content {
+    background-color: #1e1e1e;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(168, 168, 168, 0.6);
+    max-width: 700px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+
+h1 {
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+h2 {
+    font-size: 18px;
+    color: #fff;
+    margin-top: 20px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+form input {
+    padding: 10px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    background: #2a2a2a;
+}
+
+form button {
+    padding: 5px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+
+.item-to-do {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #2a2a2a;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+    text-align: left;
+}
+
+.item-to-do p {
+    margin: 0;
+    flex: 1;
+    color: #fff;
+    word-break: break-all;
+}
+
+.item-to-do input {
+    transform: scale(1.2);
+}
+
+button {
+    background-color: #ff1f1f93;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#cont-completed-list p{
+    text-decoration: line-through;
+}
+
+#change-styles{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    padding: 20px;
+}
