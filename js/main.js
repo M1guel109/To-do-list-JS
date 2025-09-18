@@ -52,6 +52,22 @@ addBtn.addEventListener('click', () => {
     }
 });
 
+input.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+        const textoItem = input.value.trim();
+
+        if (textoItem === "") {
+            alert('No se puede crear una tarea vacía');
+        } else {
+            const newItem = createToDoItem(textoItem);
+            toDoList.appendChild(newItem);
+            eventsToItem(newItem);
+            input.value = "";
+        }
+    }
+});
+
+
 // La siguiente funcion nos permitira agregar el funcionamiento principal sobre las tareas,es decir ,marcar la tarea como completada o en dado caso eliminarla
 function eventsToItem(item) {
     // Utilizamos query selector para capturar el input y el button que estan dentro del item
